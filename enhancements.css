@@ -671,67 +671,61 @@ body {
 .order-history-item b { font-size: 11px; color: #f1f5f9; }
 .order-history-item small { font-size: 10px; color: #94a3b8; }
 
-/* Quick Growth Services Cards & Quantity Pills */
-.service-quick-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
-  gap: 10px;
-  max-width: 900px;
-  margin: 22px auto 0;
+/* Compact Growth Services Chips & Quantity Pills */
+.services-wrap {
+  padding-top: 34px;
+  padding-bottom: 34px;
 }
 
-.svc-quick-card {
+.service-builder {
+  margin-top: 16px;
+}
+
+.svc-chips-wrap {
   display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 14px;
+}
+
+.svc-chip {
+  display: inline-flex;
   align-items: center;
-  gap: 10px;
-  text-align: right;
-  padding: 11px 13px;
-  border-radius: 13px;
-  border: 1px solid rgba(255, 255, 255, .1);
-  background: rgba(13, 17, 29, .78);
-  transition: transform .2s ease, border-color .2s ease, background .2s ease;
-}
-
-.svc-quick-card:hover {
-  transform: translateY(-2px);
-  border-color: rgba(251, 191, 36, .42);
-}
-
-.svc-quick-card.svc-active {
-  border-color: rgba(251, 191, 36, .68);
-  background: linear-gradient(135deg, rgba(245, 158, 11, .16), rgba(15, 23, 42, .88));
-  box-shadow: 0 8px 24px rgba(245, 158, 11, .14);
-}
-
-.svc-q-icon {
-  width: 34px;
-  height: 34px;
+  gap: 6px;
+  padding: 7px 11px;
   border-radius: 10px;
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-  color: #fbbf24;
-  background: rgba(245, 158, 11, .12);
-  border: 1px solid rgba(251, 191, 36, .24);
-}
-
-.svc-quick-card > div {
-  display: grid;
-  gap: 3px;
-  min-width: 0;
-}
-
-.svc-quick-card b {
+  border: 1px solid rgba(255, 255, 255, .12);
+  background: rgba(255, 255, 255, .04);
+  color: #cbd5e1;
   font-size: 11px;
-  color: #f8fafc;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  transition: all .2s ease;
 }
 
-.svc-quick-card small {
-  font-size: 10px;
-  color: #fbbf24;
+.svc-chip svg { color: #fbbf24; flex-shrink: 0; }
+.svc-chip b { font-size: 10px; color: #fbbf24; font-weight: 700; }
+
+.svc-chip:hover {
+  border-color: rgba(251, 191, 36, .45);
+  color: #ffffff;
+}
+
+.svc-chip.svc-active {
+  border-color: rgba(251, 191, 36, .7);
+  background: linear-gradient(135deg, rgba(245, 158, 11, .2), rgba(15, 23, 42, .88));
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(245, 158, 11, .16);
+}
+
+@media (max-width: 760px) {
+  .services-wrap { padding-top: 26px; padding-bottom: 26px; }
+  .svc-chips-wrap {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+  .svc-chips-wrap::-webkit-scrollbar { display: none; }
+  .svc-chip { flex-shrink: 0; }
 }
 
 .qty-pills {
