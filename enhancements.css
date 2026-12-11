@@ -670,3 +670,95 @@ body {
 
 .order-history-item b { font-size: 11px; color: #f1f5f9; }
 .order-history-item small { font-size: 10px; color: #94a3b8; }
+
+/* Quick Growth Services Cards & Quantity Pills */
+.service-quick-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+  gap: 10px;
+  max-width: 900px;
+  margin: 22px auto 0;
+}
+
+.svc-quick-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: right;
+  padding: 11px 13px;
+  border-radius: 13px;
+  border: 1px solid rgba(255, 255, 255, .1);
+  background: rgba(13, 17, 29, .78);
+  transition: transform .2s ease, border-color .2s ease, background .2s ease;
+}
+
+.svc-quick-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(251, 191, 36, .42);
+}
+
+.svc-quick-card.svc-active {
+  border-color: rgba(251, 191, 36, .68);
+  background: linear-gradient(135deg, rgba(245, 158, 11, .16), rgba(15, 23, 42, .88));
+  box-shadow: 0 8px 24px rgba(245, 158, 11, .14);
+}
+
+.svc-q-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: #fbbf24;
+  background: rgba(245, 158, 11, .12);
+  border: 1px solid rgba(251, 191, 36, .24);
+}
+
+.svc-quick-card > div {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+.svc-quick-card b {
+  font-size: 11px;
+  color: #f8fafc;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.svc-quick-card small {
+  font-size: 10px;
+  color: #fbbf24;
+}
+
+.qty-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: -4px 0 14px;
+}
+
+.qty-pill {
+  padding: 6px 11px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, .14);
+  background: rgba(255, 255, 255, .04);
+  color: #cbd5e1;
+  font-size: 11px;
+  font-weight: 700;
+  transition: all .2s ease;
+}
+
+.qty-pill:hover {
+  border-color: rgba(251, 191, 36, .45);
+  color: #fde68a;
+}
+
+.qty-pill.qty-active {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  border-color: rgba(253, 230, 138, .5);
+  color: #090c14;
+}

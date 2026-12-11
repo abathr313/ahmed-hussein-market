@@ -1,5 +1,5 @@
 (function(){
-const KEY='souq-social-v7';
+const KEY='souq-social-v8';
 const xmlEsc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 
 function cardArt(platform, handle, followers, engagement, niche, c1, c2, c3){
@@ -78,7 +78,18 @@ const initial={
     {id:'acc-7',platform:'TikTok',type:'direct',title:'ألعاب وبثوث مباشرة | 164 ألف متابع',description:'حساب قيمنق نشط مع متابعين مهتمين بـ PUBG وValorant وجاهز لفتح البث المباشر.',handle:'@iraq.gaming',followers:164000,engagement:9.8,price:245000,image:'./assets/gaming.jpg',verified:true,email:true,credentials:{username:'iraq.gaming',password:'GameIQ!2026',email:'gaming@example.com'}}
   ],
   methods:[{id:'pay-1',name:'زين كاش',number:'0780 123 4567',instructions:'حوّل المبلغ المطلوب ثم أرفق صورة الإيصال ورقم التحويل إن توفر.',active:true,image:''},{id:'pay-2',name:'Asia حوالة',number:'0770 555 1288',instructions:'التحويل إلى الرقم أعلاه. يرجى كتابة اسم المستخدم في الملاحظات.',active:true,image:''},{id:'pay-3',name:'USDT · TRC20',number:'TX9f...7k2P',instructions:'أرسل USDT عبر شبكة TRC20 فقط. تأكد من الشبكة قبل التحويل.',active:false,image:''}],
-  services:[{id:'svc-1',platform:'Instagram',name:'متابعون بجودة عالية',unit:'لكل 1,000',price:6500},{id:'svc-2',platform:'Instagram',name:'إعجابات للمنشورات',unit:'لكل 1,000',price:2200},{id:'svc-3',platform:'Instagram',name:'مشاهدات ريلز',unit:'لكل 1,000',price:1300},{id:'svc-4',platform:'TikTok',name:'متابعون تيك توك',unit:'لكل 1,000',price:8500},{id:'svc-5',platform:'TikTok',name:'مشاهدات فيديو',unit:'لكل 1,000',price:1100},{id:'svc-6',platform:'TikTok',name:'إعجابات تيك توك',unit:'لكل 1,000',price:1900}],
+  services:[
+    {id:'svc-1',platform:'Instagram',name:'زيادة متابعين انستقرام (فولو حقيقي + ضمان)',unit:'لكل 1,000',price:6500},
+    {id:'svc-2',platform:'Instagram',name:'زيادة لايكات منشورات انستقرام',unit:'لكل 1,000',price:2200},
+    {id:'svc-3',platform:'Instagram',name:'زيادة مشاهدات ريلز وفيديو انستقرام',unit:'لكل 1,000',price:1300},
+    {id:'svc-7',platform:'Instagram',name:'زيادة مشاهدات ستوري انستقرام',unit:'لكل 1,000',price:1800},
+    {id:'svc-8',platform:'Instagram',name:'تعليقات وتفاعل عربي مخصص',unit:'لكل 1,000',price:9000},
+    {id:'svc-4',platform:'TikTok',name:'زيادة متابعين تيك توك (فولو ثابت)',unit:'لكل 1,000',price:8500},
+    {id:'svc-5',platform:'TikTok',name:'زيادة مشاهدات فيديو تيك توك (فوري)',unit:'لكل 1,000',price:1100},
+    {id:'svc-6',platform:'TikTok',name:'زيادة لايكات تيك توك',unit:'لكل 1,000',price:1900},
+    {id:'svc-9',platform:'TikTok',name:'مشاركات وحفظ إكسبلور تيك توك',unit:'لكل 1,000',price:2500},
+    {id:'svc-10',platform:'TikTok',name:'مشاهدات بث مباشر تيك توك',unit:'لكل 1,000',price:7500}
+  ],
   orders:[
     {id:'ord-demo',type:'wallet',status:'pending',buyer:'demo_user',contact:'0770 000 0000',amount:50000,method:'زين كاش',createdAt:Date.now()-3600000,receipt:receiptArt('زين كاش',50000,'ZC-894120'),note:'طلب شحن تجريبي مع إيصال جاهز للمعاينة'},
     {id:'ord-demo-2',type:'service',status:'approved',buyer:'demo_user',contact:'@tech.baghdad',amount:13000,method:'المحفظة',createdAt:Date.now()-7200000,receipt:'',note:'طلب خدمة متابعين (2,000 متابع)'}
